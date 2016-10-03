@@ -2,19 +2,19 @@
 
 Python is a high level, general programming language and is widely used in Machine Learning. 
 
-## Installation
+## Python Installation
 
 ### Mac
 
 Probably already installed 
 
-### Python
+### Windows
 
 Install w/ pip (A python package installer)
 
-## Syntax
+## Python 101
 
-Python 101
+### Syntax and Data Structures
 
 This is how you create variables:
 
@@ -53,6 +53,14 @@ Matrix Operators
    b**2
 
    a - b
+
+### Importing Python Libraries 
+
+    import library_name_goes_here 
+
+## First ML Algorithm: K NEAREST NEIGHBORS
+
+    
 
 
 
