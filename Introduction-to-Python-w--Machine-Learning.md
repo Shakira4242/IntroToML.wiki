@@ -40,28 +40,26 @@ Commenting
 
 Operators
 
-   a = 10
-   b = 15
-   a + b
+    a = 10
+    b = 15
+    a + b
 
 Matrix Operators 
 
-   a = np.array([1,2,3])
-   a**2
-
-   b = np.array([1,1,1])
-   b**2
-
-   a - b
+    a = np.array([1,2,3])
+    a**2
+    b = np.array([1,1,1])
+    b**2
+    a - b
 
 ### Importing Python Libraries 
 
-    import library_name_goes_here 
+    # import library_name_goes_here 
+    import numpy as np
+    a = np.array([1,2,3])
+    a.sum(axis=0)
 
 ## First ML Algorithm: K NEAREST NEIGHBORS
 
+    Summary: Works by finding closest "neighbors" and returning the class or label that belongs to most of the neighbors.
     
-
-
-
-   
