@@ -1,4 +1,6 @@
 
+***
+
 ## Python Installation
 
 Python is a high level, general programming language and is widely used in Machine Learning. 
@@ -10,6 +12,8 @@ Probably already installed
 ### Windows
 
 Install w/ pip (A python package installer)
+
+***
 
 ## Python 101
 
@@ -57,6 +61,8 @@ Matrix Operators
     import numpy as np
     a = np.array([1,2,3])
     a.sum(axis=0)
+
+***
 
 ## First ML Algorithm: K NEAREST NEIGHBORS
 
