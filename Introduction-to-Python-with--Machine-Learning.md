@@ -67,6 +67,7 @@ Matrix Operators
 ## K NEAREST NEIGHBORS
 
 Summary: Works by finding closest "neighbors" and returning the class or label that belongs to most of the neighbors.
+
 Pros: Easy to implement, Cons: Not efficient under numerous circumstances
 
 ***
