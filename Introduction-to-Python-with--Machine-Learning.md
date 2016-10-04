@@ -1,6 +1,7 @@
-Python is a high level, general programming language and is widely used in Machine Learning. 
 
 ## Python Installation
+
+Python is a high level, general programming language and is widely used in Machine Learning. 
 
 ### Mac
 
