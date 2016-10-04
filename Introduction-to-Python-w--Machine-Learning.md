@@ -1,4 +1,6 @@
-# Introduction to Python
+
+**# Introduction to Python**
+
 
 Python is a high level, general programming language and is widely used in Machine Learning. 
 
