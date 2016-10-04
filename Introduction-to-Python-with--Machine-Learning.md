@@ -1,15 +1,15 @@
 
 ***
 
-## Python Installation
+## Installing Python
 
 Python is a high level, general programming language and is widely used in Machine Learning. 
 
-### Mac
+#### Mac
 
 Probably already installed 
 
-### Windows
+#### Windows
 
 Install w/ pip (A python package installer)
 
