@@ -17,7 +17,7 @@ Install w/ pip (A python package installer)
 
 ## Python 101
 
-### Syntax and Data Structures
+#### Syntax and Data Structures
 
 This is how you create variables:
 
@@ -55,7 +55,7 @@ Matrix Operators
     b**2
     a - b
 
-### Importing Python Libraries 
+#### Importing Libraries 
 
     # import library_name_goes_here 
     import numpy as np
@@ -64,7 +64,9 @@ Matrix Operators
 
 ***
 
-## First ML Algorithm: K NEAREST NEIGHBORS
+## K NEAREST NEIGHBORS
 
     Summary: Works by finding closest "neighbors" and returning the class or label that belongs to most of the neighbors.
-    
+    Pros: Easy to implement, Cons: Not efficient under numerous circumstances
+
+***
