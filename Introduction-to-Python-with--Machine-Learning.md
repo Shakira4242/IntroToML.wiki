@@ -17,9 +17,7 @@ Install w/ pip (A python package installer)
 
 ## Python 101
 
-#### **Syntax and Data Structures**
-
-This is how you create variables:
+**This is how you create variables:**
 
     a = 3
     car = "ford"
@@ -55,7 +53,7 @@ This is how you create variables:
     b**2
     a - b
 
-#### **Importing Libraries**
+**Importing Libraries**
 
     # import library_name_goes_here 
     import numpy as np
