@@ -66,11 +66,11 @@ https://www.codecademy.com/courses/introduction-to-python
 ***
 
 ##  K NEAREST NEIGHBORS: 
-### https://github.com/Shakira4242/IntroToML
 
 **Summary: Works by finding closest "neighbors" and returning the class or label that belongs to most of the neighbors.**
 
 * Pros: Easy to implement
 * Cons: Not efficient under numerous circumstances
 
+https://github.com/Shakira4242/IntroToML
 ***
