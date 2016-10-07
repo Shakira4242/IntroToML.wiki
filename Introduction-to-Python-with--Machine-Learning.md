@@ -5,11 +5,11 @@
 
 Python is a high level, general programming language and is widely used in Machine Learning. 
 
-#### Mac
+#### **Mac**
 
 Probably already installed 
 
-#### Windows
+#### **Windows**
 
 Install w/ pip (A python package installer)
 
@@ -17,7 +17,7 @@ Install w/ pip (A python package installer)
 
 ## Python 101
 
-#### Syntax and Data Structures
+#### **Syntax and Data Structures**
 
 This is how you create variables:
 
@@ -25,29 +25,29 @@ This is how you create variables:
     car = "ford"
     food = False
 
-Creating functions:
+**Creating functions:**
 
     func something():
     sayhi = "hi"
     return sayhi
 
-Whitespace is important!
+**Whitespace is important!**
 
     func something():
         sayhi = "hi"
         return sayhi
 
-Commenting
+**Commenting**
 
     #THIS IS A COMMENT
 
-Operators
+**Operators**
 
     a = 10
     b = 15
     a + b
 
-Matrix Operators 
+**Matrix Operators**
 
     a = np.array([1,2,3])
     a**2
@@ -55,14 +55,14 @@ Matrix Operators
     b**2
     a - b
 
-#### Importing Libraries 
+#### **Importing Libraries**
 
     # import library_name_goes_here 
     import numpy as np
     a = np.array([1,2,3])
     a.sum(axis=0)
 
-Additional Resources
+**Additional Resources**
 https://www.codecademy.com/courses/introduction-to-python
 
 ***
