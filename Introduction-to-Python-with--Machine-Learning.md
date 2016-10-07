@@ -55,6 +55,9 @@ Matrix Operators
     b**2
     a - b
 
+Additional Resources
+https://www.codecademy.com/courses/introduction-to-python
+
 #### Importing Libraries 
 
     # import library_name_goes_here 
