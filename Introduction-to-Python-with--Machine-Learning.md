@@ -55,15 +55,15 @@ Matrix Operators
     b**2
     a - b
 
-Additional Resources
-https://www.codecademy.com/courses/introduction-to-python
-
 #### Importing Libraries 
 
     # import library_name_goes_here 
     import numpy as np
     a = np.array([1,2,3])
     a.sum(axis=0)
+
+Additional Resources
+https://www.codecademy.com/courses/introduction-to-python
 
 ***
 
