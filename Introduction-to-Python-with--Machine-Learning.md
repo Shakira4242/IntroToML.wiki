@@ -71,4 +71,6 @@ Summary: Works by finding closest "neighbors" and returning the class or label t
 * Pros: Easy to implement
 * Cons: Not efficient under numerous circumstances
 
+Sample Project: Week 1 at https://github.com/Shakira4242/IntroToML
+
 ***
